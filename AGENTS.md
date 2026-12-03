@@ -47,3 +47,7 @@ fat tools         # 실행 가능한 툴 스크립트
 - `node_modules/vscode/`는 CLI용 mock. 확장 런타임에서는 실제 VSCode API 사용.
 - 빌드: `npm run compile` (tsc + webview JS 구문 검증)
 - 테스트: `npm test` (vitest 58개)
+
+## 버그 회귀 검증
+
+- 버그 수정 시 기존 오답노트·회귀 이력에서 영향 범위의 과거 수정 버그도 추적하고, 독립 계약에서 도출한 입력군·상태·연산 순서의 성질을 검증하는 속성 기반 테스트(Property-based Test)로 일반화한다. 실패 seed와 축소된 최소 반례(가능한 경우)를 재현 가능한 회귀 사례로 보존한다. 속성화가 부적합하면 기존 재현 테스트와 그 사유를 유지한다.
